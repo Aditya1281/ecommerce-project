@@ -1,6 +1,6 @@
-# QA Testing Project
 
-This project is created for QA Resume and Testing Practice.
+
+
 
 ## Features
 - Login Validation
